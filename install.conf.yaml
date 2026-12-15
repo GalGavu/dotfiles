@@ -26,7 +26,7 @@
     - proto
     - lazygit
     - lazydocker
-    - zoom
+    # - zoom
     # - podman
 
 - cask:
@@ -53,9 +53,11 @@
     - raycast
     - obsidian
     - slack
-    - google-chrome
+    # - google-chrome
     - macsyzones
     - claude-code
     - claude
     - raycast
     - ghostty
+    - trilium-notes
+    - hermes-desktop
