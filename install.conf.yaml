@@ -40,7 +40,7 @@
     # - podman-desktop
     - ngrok
     - comfyui
-    - cursor
+    - grok-build-app-
     # - syncthing-app
     - lm-studio
     - logi-options+
